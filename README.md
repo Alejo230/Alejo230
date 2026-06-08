@@ -83,6 +83,15 @@ como **Analista SOC Junior** para crecer en **ciberseguridad y operaciones de se
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white">
 </p>
 
+**Generative AI**
+<p>
+  <img src="https://img.shields.io/badge/ChatGPT-74aa9c?style=flat&logo=openai&logoColor=white">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white">
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-181717?style=flat&logo=githubcopilot&logoColor=white">
+  <img src="https://img.shields.io/badge/AI--Assisted%20Documentation-555?style=flat">
+</p>
+
 ---
 
 ## 📜 Certifications
@@ -128,5 +137,6 @@ Instituto Universitario de Nuevas Profesiones — Venezuela *(2012 – 2015)*
 </p>
 
 <!--
+  Optional: 
   ![Stats](https://github-readme-stats.vercel.app/api?username=Alejo230&show_icons=true&theme=tokyonight)
 -->
